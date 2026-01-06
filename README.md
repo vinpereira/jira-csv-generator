@@ -1,0 +1,1 @@
+A simple Jira data generator that dumps data into a CSV file.
